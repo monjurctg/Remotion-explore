@@ -37,3 +37,12 @@ next-env.d.ts
 out/
 .env
 build
+
+# Agent/Tool Directories
+.agent/
+.agents/
+.claude/
+.codex/
+.gemini/
+.qoder/
+.zencoder/

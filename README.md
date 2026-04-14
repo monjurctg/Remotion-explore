@@ -1,88 +1,60 @@
-<img src="https://github.com/remotion-dev/template-next/assets/1629785/9092db5f-7c0c-4d38-97c4-5f5a61f5cc098" />
-<br/>
-<br/>
+# RemoViral (রিমোভাইরাল) ✨
 
-This is a Next.js template for building programmatic video apps, with [`@remotion/player`](https://remotion.dev/player) and [`@remotion/lambda`](https://remotion.dev/lambda) built in.
+**RemoViral** is a high-performance, browser-based video generation platform designed for social media creators. Built with Next.js, React 19, and Remotion, it allows you to create professional 9:16 vertical videos with **zero manual editing skills**.
 
-This template uses the Next.js App directory, with TailwindCSS. There is a [Non-TailwindCSS version](https://github.com/remotion-dev/template-next-app-dir), and a [Pages directory version](https://github.com/remotion-dev/template-next-pages-dir) of this template available.
+## 🚀 Key Features
 
-<img src="https://github.com/remotion-dev/template-next/assets/1629785/c9c2e5ca-2637-4ec8-8e40-a8feb5740d88" />
+- **Programmatic Video**: High-end templates (`Hero`, `List`, `MultiFrame`) powered by [Remotion](https://remotion.dev).
+- **In-Browser Rendering**: Export MP4 videos directly from your browser using FFmpeg WASM—no server costs required.
+- **Cinematic Studio**: A pro-grade IDE with real-time previews, scene timelines, and property inspectors.
+- **Bengali First**: Native support for Bengali typography (Hind Siliguri) and content localization.
+- **Modern Stack**: Next.js 16 (App Router), React 19, Tailwind CSS 4, and Framer Motion.
 
-## Getting Started
+## 🛠️ Tech Stack
 
-[Use this template](https://github.com/new?template_name=template-next-app-dir-tailwind&template_owner=remotion-dev) to clone it into your GitHub account. Run
+- **Framework**: [Next.js 16](https://nextjs.org) + [React 19](https://react.dev)
+- **Video Engine**: [Remotion](https://remotion.dev)
+- **Encoder**: [@ffmpeg/ffmpeg](https://github.com/ffmpegwasm/ffmpeg.wasm) (WASM)
+- **Styling**: Tailwind CSS 4 & Framer Motion
+- **Icons**: Lucide React
+- **Validation**: Zod
 
+## 🏁 Getting Started
+
+### 1. Installation
+
+```bash
+npm install
 ```
-npm i
-```
 
-afterwards. Alternatively, use this command to scaffold a project:
+### 2. Start Development
 
-```
-npx create-video@latest --next-tailwind
-```
-
-## Commands
-
-Start the Next.js dev server:
-
-```
+```bash
 npm run dev
 ```
+Navigate to `http://localhost:3000` to see the landing page or `http://localhost:3000/editor` to open the studio.
 
-Open the Remotion Studio:
+### 3. Open Remotion Studio (for Template Dev)
 
-```
-npx remotion studio
-```
-
-Render a video locally:
-
-```
-npx remotion render
+```bash
+npm run remotion
 ```
 
-Upgrade Remotion:
+## 📦 Deployment & Rendering
 
-```
-npx remotion upgrade
-```
-
-The following script will set up your Remotion Bundle and Lambda function on AWS:
-
-```
-node deploy.mjs
+### Local Rendering
+```bash
+npm run render
 ```
 
-You should run this script after:
+### AWS Lambda Rendering (Pro Feature)
+This project is pre-configured for `@remotion/lambda`. 
+1. Set up your AWS credentials in `.env`.
+2. Run `node deploy.mjs` to bundle and deploy your functions.
 
-- changing the video template
-- changing `config.mjs`
-- upgrading Remotion to a newer version
+## 📄 License
 
-## Set up rendering on AWS Lambda
+This project is licensed under the MIT License. Note that some Remotion features may require a company license for commercial use.
 
-This template supports rendering the videos via [Remotion Lambda](https://remotion.dev/lambda).
-
-1. Copy the `.env.example` file to `.env` and fill in the values.
-   Complete the [Lambda setup guide](https://www.remotion.dev/docs/lambda/setup) to get your AWS credentials.
-
-1. Edit the `config.mjs` file to your desired Lambda settings.
-
-1. Run `node deploy.mjs` to deploy your Lambda function and Remotion Bundle.
-
-## Docs
-
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://remotion.dev/discord).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://remotion.dev/issue).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+---
+Made with ❤️ by Mohit Yadav
